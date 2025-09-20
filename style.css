@@ -1,0 +1,43 @@
+/* .box{
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    border: 4px solid black;
+    border-radius: 150px;
+    margin: 20px;
+    background-color: lightcoral;
+} */
+
+/* syntax for gradient:- 
+background-image : linear/radical/conic gradient (direction/angle , color1,color2,....)
+*/
+
+.container{
+    width: 500px;
+    height: 900px;
+    border: 5px solid black;
+    margin: 50px;
+    /* background-image: linear-gradient(green,yellow) */
+    /* background-image: linear-gradient(to bottom right,red,yellow); */
+    /* background-image: linear-gradient(320deg,red,yellow);
+     */
+     background-image: repeating-linear-gradient(45deg, hsla(64,83%,54%,0.05) 0px, hsla(64,83%,54%,0.05) 1px,transparent 1px, transparent 11px,hsla(64,83%,54%,0.05) 11px, hsla(64,83%,54%,0.05) 12px,transparent 12px, transparent 32px),repeating-linear-gradient(90deg, hsla(64,83%,54%,0.05) 0px, hsla(64,83%,54%,0.05) 1px,transparent 1px, transparent 11px,hsla(64,83%,54%,0.05) 11px, hsla(64,83%,54%,0.05) 12px,transparent 12px, transparent 32px),repeating-linear-gradient(0deg, hsla(64,83%,54%,0.05) 0px, hsla(64,83%,54%,0.05) 1px,transparent 1px, transparent 11px,hsla(64,83%,54%,0.05) 11px, hsla(64,83%,54%,0.05) 12px,transparent 12px, transparent 32px),repeating-linear-gradient(135deg, hsla(64,83%,54%,0.05) 0px, hsla(64,83%,54%,0.05) 1px,transparent 1px, transparent 11px,hsla(64,83%,54%,0.05) 11px, hsla(64,83%,54%,0.05) 12px,transparent 12px, transparent 32px),linear-gradient(90deg, rgb(41, 27, 158),rgb(249, 77, 212));
+}
+.circle{
+    height: 100px;
+    width: 100px;
+    background-color: lightcoral;
+    border: 3px solid black;
+    border-radius: 50%;
+   margin: 25px;
+
+}
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: lightcoral;
+    border: 3px solid black;
+    padding: 15px;
+    margin: 20px;
+    text-align: center;
+}
